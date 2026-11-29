@@ -4,7 +4,7 @@ Pronouns: `he/him`
 
 ## About Me
 
-I'm a developer with a depth-first approach to learning — I'd rather deeply understand how one thing works than skim the surface of ten. Right now that means working from software down toward hardware: not just using tools, but understanding *why* they work the way they do. I build in the way that makes sense to me, on my own terms — not to keep up with anyone else's timeline. I enjoy working with people — collaboration shows me perspectives and problem-solving approaches I wouldn't land on alone.
+I'm a developer with a depth-first approach to learning — I'd rather deeply understand how one thing works than skim the surface of ten. Right now that means working from software down toward hardware: not just using tools, but understanding *why* they work the way they do. I enjoy working with people — collaboration shows me perspectives and problem-solving approaches I wouldn't land on alone.
 
 ## 🚧 Currently Building
 
