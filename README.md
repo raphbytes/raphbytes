@@ -24,9 +24,6 @@ It's both a serious technical vehicle for learning and a portfolio piece: a two-
 **Building toward:**
 
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 
 ## 📈 Where I'm At
@@ -35,14 +32,13 @@ A snapshot, not a scorecard — this is exactly where things stand right now.
 
 | Skill | Status |
 |---|---|
-| D3.js | Comfortable, shipped in production (Nexera) |
-| Three.js | Foundational, revisiting soon |
-| Node / Express / MongoDB | Mid-course (through advanced auth) |
-| React | Not started yet |
+| D3.js | Comfortable, shipped in production (Mirador) |
+| Three.js | Foundational, learning is on going|
+| React | started|
 
 ## 🎯 Goal
 
-Working toward MERN stack + data visualization + 3D web development — with the deeper goal of understanding computers the way I understand myself: from the code down to the machine.
+Working towards Specializing data visualization and 3D web development — with the deeper goal of understanding computers the way I understand myself: from the code down to the machine.
 
 ## 📫 Reach Me
 
