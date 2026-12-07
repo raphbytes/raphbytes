@@ -38,7 +38,7 @@ A snapshot, not a scorecard — this is exactly where things stand right now.
 
 ## 🎯 Goal
 
-Working towards Specializing data visualization and 3D web development — with the deeper goal of understanding computers the way I understand myself: from the code down to the machine.
+Working towards Specializing in data visualization and 3D web development — with the deeper goal of understanding computers the way I understand myself: from the code down to the machine.
 
 ## 📫 Reach Me
 
