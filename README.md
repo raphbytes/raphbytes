@@ -10,7 +10,7 @@ I'm a developer with a depth-first approach to learning — I'd rather deeply un
 
 **[Mirador](#)** — a cinematic data visualization portfolio SPA built with vanilla JavaScript, D3.js, and Three.js.
 
-It's both a serious technical vehicle for learning and a portfolio piece: a two-zone architecture (lightweight marketing/auth shell + a heavy dashboard SPA). Seven dashboards, eight visualizations — from a music industry revenue streamgraph to a Sankey energy flow diagram.
+It's both a serious technical vehicle for learning and a portfolio piece: a two-zone architecture (Lightweight landing/wrapper shell + a heavy dashboard SPA). Seven dashboards, eight visualizations — from a music industry revenue streamgraph to a Sankey energy flow diagram.
 
 ## 🧰 Tech Stack
 
